@@ -1,432 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-12-10T08:28:44.616717+01:00",
-      "marketcap": 1616827618432.794,
-      "prices": {
-        "LTC": {
-          "name": "Litecoin",
-          "price": 33.20559260903068,
-          "change_1h": 0.153798769964,
-          "change_24h": 3.494092461538
-        },
-        "XRP": {
-          "name": "XRP AI",
-          "price": 4.4896648751553e-05,
-          "change_1h": 2.584320795442,
-          "change_24h": 2.584320795442
-        },
-        "DOGE": {
-          "name": "Department of Gov Efficiency (deptofgovtefficiency.com)",
-          "price": 0.006436114193463411,
-          "change_1h": 0.138170465179,
-          "change_24h": 2.372384298025
-        },
-        "XMR": {
-          "name": "Monero AI",
-          "price": 0.000160450241375844,
-          "change_1h": 4.413111486518,
-          "change_24h": 4.413111486518
-        },
-        "XLM": {
-          "name": "Stellar",
-          "price": 0.11302934959418637,
-          "change_1h": 0.321622033563,
-          "change_24h": 1.227342058183
-        },
-        "ARB": {
-          "name": "ARB Protocol",
-          "price": 2.852806755278e-06,
-          "change_1h": 0.006323505106,
-          "change_24h": 2.20282827052
-        },
-        "ETH": {
-          "name": "Bridged ETH (NEAR Intents)",
-          "price": 1477.1943180643382,
-          "change_1h": 0.003074189572,
-          "change_24h": -0.003021307803
-        },
-        "ZEC": {
-          "name": "Zcash AI",
-          "price": 0.000417422784926782,
-          "change_1h": 0.099119805477,
-          "change_24h": 0.099119805477
-        },
-        "IOTA": {
-          "name": "IOTA",
-          "price": 0.024099049295201506,
-          "change_1h": 0.68107072466,
-          "change_24h": -0.702202412932
-        },
-        "STORJ": {
-          "name": "Storj",
-          "price": 0.009566749917893134,
-          "change_1h": -0.518106109018,
-          "change_24h": 2.619761794163
-        },
-        "ZRX": {
-          "name": "0x Protocol",
-          "price": 0.06291519862663672,
-          "change_1h": 1.141126819122,
-          "change_24h": 3.343407834784
-        },
-        "TRX": {
-          "name": "TRON",
-          "price": 0.24975453358960162,
-          "change_1h": 0.243401460192,
-          "change_24h": 0.936835564539
-        },
-        "LINK": {
-          "name": "Chainlink",
-          "price": 6.880463592408127,
-          "change_1h": 0.29394373154,
-          "change_24h": 3.172937699309
-        },
-        "ADA": {
-          "name": "Cardano Inu",
-          "price": 6.343204317749e-06,
-          "change_1h": -0.047939398265,
-          "change_24h": -0.047939398265
-        },
-        "REQ": {
-          "name": "Request",
-          "price": 0.031926664220366927,
-          "change_1h": 0.807739667959,
-          "change_24h": 1.999104624804
-        },
-        "FIL": {
-          "name": "Filecoin",
-          "price": 0.376913612030463,
-          "change_1h": 0.697396986572,
-          "change_24h": 4.511785571097
-        },
-        "THETA": {
-          "name": "Theta Network",
-          "price": 0.11192556480959871,
-          "change_1h": 1.003051224372,
-          "change_24h": 4.793305066947
-        },
-        "QNT": {
-          "name": "Quant",
-          "price": 111.37868529232333,
-          "change_1h": 0.153473756558,
-          "change_24h": 2.158093655256
-        },
-        "FET": {
-          "name": "Artificial Superintelligence Alliance",
-          "price": 0.0815121431075789,
-          "change_1h": 1.01886247838,
-          "change_24h": 10.70950191229
-        },
-        "COTI": {
-          "name": "COTI",
-          "price": 0.005845839881666874,
-          "change_1h": 1.338657187436,
-          "change_24h": 4.295285196014
-        },
-        "ALGO": {
-          "name": "Algorand",
-          "price": 0.08414270604921302,
-          "change_1h": -1.351689248528,
-          "change_24h": -2.768786278167
-        },
-        "RUNE": {
-          "name": "Rune",
-          "price": 0.44206949123651373,
-          "change_1h": 0.050527869142,
-          "change_24h": 0.051474680676
-        },
-        "STX": {
-          "name": "Seagate Technology Holdings PLC (Derivatives)",
-          "price": 483.2146094412414,
-          "change_1h": 0.563899042697,
-          "change_24h": 4.64401307488
-        },
-        "CKB": {
-          "name": "Nervos Network",
-          "price": 0.001269331768973768,
-          "change_1h": -4.912215228786,
-          "change_24h": 3.812098599198
-        },
-        "SOL": {
-          "name": "Wrapped Solana",
-          "price": 55.866822837311815,
-          "change_1h": -0.211241404852,
-          "change_24h": 0.811177293962
-        },
-        "AR": {
-          "name": "Arweave",
-          "price": 1.8592979968225218,
-          "change_1h": 1.148767439984,
-          "change_24h": 6.925083968627
-        },
-        "RENDER": {
-          "name": "Render",
-          "price": 1.0390284989359446,
-          "change_1h": -0.376918119529,
-          "change_24h": 5.294787918559
-        },
-        "SKL": {
-          "name": "SKALE",
-          "price": 0.002162077676533539,
-          "change_1h": 0.444166933608,
-          "change_24h": 0.90250750816
-        },
-        "COMP": {
-          "name": "Compound",
-          "price": 10.2467093453153,
-          "change_1h": -0.265337983359,
-          "change_24h": 1.16038924899
-        },
-        "AVAX": {
-          "name": "Avalanche",
-          "price": 5.298125605869985,
-          "change_1h": 0.205986121887,
-          "change_24h": 1.230325908167
-        },
-        "SHIB": {
-          "name": "SHIBA INU",
-          "price": 6.72029157044476e-10,
-          "change_1h": -0.003662269313,
-          "change_24h": -4.162675821104
-        },
-        "CRV": {
-          "name": "Curve DAO Token",
-          "price": 0.12388478825064389,
-          "change_1h": 0.506887315793,
-          "change_24h": 4.216044627142
-        },
-        "GRT": {
-          "name": "The Graph",
-          "price": 0.014105842510237264,
-          "change_1h": 0.315051569567,
-          "change_24h": 5.437622252677
-        },
-        "SUSHI": {
-          "name": "SushiSwap",
-          "price": 0.12043769589254232,
-          "change_1h": 0.318954356234,
-          "change_24h": 8.29457799162
-        },
-        "CAKE": {
-          "name": "Pancake",
-          "price": 1.2529064692975485,
-          "change_1h": 0.360706271137,
-          "change_24h": 2.012191410022
-        },
-        "INJ": {
-          "name": "Injective",
-          "price": 4.85407616233079,
-          "change_1h": 0.12707056311,
-          "change_24h": 2.306025566143
-        },
-        "AAVE": {
-          "name": "Aave",
-          "price": 86.33826966872593,
-          "change_1h": 1.107305220836,
-          "change_24h": 6.008743305452
-        },
-        "1INCH": {
-          "name": "1inch",
-          "price": 0.04590761452029255,
-          "change_1h": 0.318728108965,
-          "change_24h": 3.976308369693
-        },
-        "SUPER": {
-          "name": "PeerMe",
-          "price": 0.000133055127178288,
-          "change_1h": 0.563340322343,
-          "change_24h": 1.5739923534
-        },
-        "MINA": {
-          "name": "Mina",
-          "price": 0.03607538194990226,
-          "change_1h": 0.464929947012,
-          "change_24h": 0.683025770171
-        },
-        "ICP": {
-          "name": "Internet Computer",
-          "price": 1.4806158014936064,
-          "change_1h": 0.740343556459,
-          "change_24h": 3.690676246373
-        },
-        "AIOZ": {
-          "name": "AIOZ Network",
-          "price": 0.05495012651577608,
-          "change_1h": 0.488137277348,
-          "change_24h": 2.45151075246
-        },
-        "PENDLE": {
-          "name": "Pendle",
-          "price": 0.904672865334759,
-          "change_1h": 0.570212947632,
-          "change_24h": 3.085355388996
-        },
-        "DOG": {
-          "name": "Dog (Bitcoin)",
-          "price": 0.000582258298197121,
-          "change_1h": -0.101726712961,
-          "change_24h": 1.686830624953
-        },
-        "OP": {
-          "name": "Optimism",
-          "price": 0.058516745412533946,
-          "change_1h": 1.802909637705,
-          "change_24h": 2.144388278176
-        },
-        "GMX": {
-          "name": "GMX",
-          "price": 6.50473742763453,
-          "change_1h": -0.592029644573,
-          "change_24h": -0.067692548033
-        },
-        "WLD": {
-          "name": "Worldcoin",
-          "price": 0.1922208923660507,
-          "change_1h": 0.365026707058,
-          "change_24h": 2.946337212815
-        },
-        "AXL": {
-          "name": "Axelar",
-          "price": 0.022472200217730293,
-          "change_1h": 0.116461286248,
-          "change_24h": 1.275807858898
-        },
-        "KAS": {
-          "name": "Kaspa",
-          "price": 0.0235771024776345,
-          "change_1h": 0.556687954635,
-          "change_24h": -2.319487588389
-        },
-        "SUI": {
-          "name": "Sui",
-          "price": 0.5538786659376961,
-          "change_1h": 0.302979509013,
-          "change_24h": 2.222822137687
-        },
-        "ONDO": {
-          "name": "Ondo",
-          "price": 0.2128431048741338,
-          "change_1h": 0.61073525826,
-          "change_24h": 1.661540126118
-        },
-        "APT": {
-          "name": "Aptos",
-          "price": 0.32895668983712784,
-          "change_1h": 0.207228341874,
-          "change_24h": 1.48823674553
-        },
-        "TAO": {
-          "name": "Bittensor",
-          "price": 140.40778470688593,
-          "change_1h": 0.188566063962,
-          "change_24h": 2.376128670244
-        },
-        "LMWR": {
-          "name": "LimeWire",
-          "price": 0.004477686726779213,
-          "change_1h": 0.166094203015,
-          "change_24h": 2.006764418768
-        },
-        "ZRO": {
-          "name": "LayerZero",
-          "price": 0.6539841401496641,
-          "change_1h": 2.010593545338,
-          "change_24h": 6.651078675535
-        },
-        "POL": {
-          "name": "Bridged Polygon (Anubis)",
-          "price": 0.05859150769468369,
-          "change_1h": 0.898686142958,
-          "change_24h": 4.856273817002
-        },
-        "WIF": {
-          "name": "World is Flat",
-          "price": 0.000497465130119444,
-          "change_1h": 0.019244511641,
-          "change_24h": -0.733578047855
-        },
-        "ATH": {
-          "name": "Aethir",
-          "price": 0.002628349970568354,
-          "change_1h": -0.453151288397,
-          "change_24h": 1.524401170673
-        },
-        "ENA": {
-          "name": "Ethena",
-          "price": 0.0920325224509009,
-          "change_1h": -0.197736773036,
-          "change_24h": -4.74300894177
-        },
-        "EIGEN": {
-          "name": "EigenCloud",
-          "price": 0.06412658869772839,
-          "change_1h": 0.647069589119,
-          "change_24h": 4.633734739516
-        },
-        "NIGHT": {
-          "name": "Midnight",
-          "price": 0.04115688344455192,
-          "change_1h": 1.269726459135,
-          "change_24h": 0.498010387586
-        },
-        "TAIKO": {
-          "name": "Taiko",
-          "price": 0.039459106771352594,
-          "change_1h": -0.611252400028,
-          "change_24h": -1.370423379535
-        },
-        "ALEO": {
-          "name": "Aleo",
-          "price": 0.017602491301608448,
-          "change_1h": 0.010266152814,
-          "change_24h": -0.808860789426
-        },
-        "HYPE": {
-          "name": "Hyperliquid",
-          "price": 57.904579363017405,
-          "change_1h": -0.220906703791,
-          "change_24h": 4.60960954668
-        },
-        "WLFI": {
-          "name": "World Liberty Financial",
-          "price": 0.006832312817523305,
-          "change_1h": -0.427263612587,
-          "change_24h": 1.366128648101
-        },
-        "MANTRA": {
-          "name": "MANTRA",
-          "price": 0.001626633936873166,
-          "change_1h": 0.300040034654,
-          "change_24h": -1.089132046097
-        },
-        "BTC": {
-          "name": "Bitcoin",
-          "price": 44642.513522272944,
-          "change_1h": -0.358623303495,
-          "change_24h": 0.80168225295
-        },
-        "UNI": {
-          "name": "Uniswap",
-          "price": 3.6241451792262476,
-          "change_1h": 0.751771681773,
-          "change_24h": 2.468077494234
-        },
-        "BABY": {
-          "name": "Babylon",
-          "price": 0.004643360209057526,
-          "change_1h": 0.923361872793,
-          "change_24h": 1.999964294557
-        },
-        "W": {
-          "name": "Wormhole",
-          "price": 0.006782502652322884,
-          "change_1h": -0.179145182964,
-          "change_24h": 2.691934459849
-        }
-      }
-    },
-    {
       "timestamp": "2026-12-11T02:20:48.652566+01:00",
       "marketcap": 1599044345495.4133,
       "prices": {
@@ -2127,6 +1701,432 @@
           "price": 0.006561116626783855,
           "change_1h": 1.065817760095,
           "change_24h": 1.111264453963
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-13T16:47:17.095960+01:00",
+      "marketcap": 1611873299352.1106,
+      "prices": {
+        "LTC": {
+          "name": "Litecoin",
+          "price": 36.8763959360911,
+          "change_1h": 0.066311925625,
+          "change_24h": 0.861043166637
+        },
+        "XRP": {
+          "name": "XRP AI",
+          "price": 4.4448083486367e-05,
+          "change_1h": 0.0,
+          "change_24h": 3.157950131425
+        },
+        "DOGE": {
+          "name": "Department of Gov Efficiency (deptofgovtefficiency.com)",
+          "price": 0.006108728489835822,
+          "change_1h": 0.0,
+          "change_24h": -1.067739290346
+        },
+        "XMR": {
+          "name": "Monero AI",
+          "price": 0.000156049946903709,
+          "change_1h": 0.0,
+          "change_24h": -2.809448226245
+        },
+        "XLM": {
+          "name": "Stellar",
+          "price": 0.1147845794830546,
+          "change_1h": -0.282406614196,
+          "change_24h": 0.236805680127
+        },
+        "ARB": {
+          "name": "ARB Protocol",
+          "price": 2.870025132384e-06,
+          "change_1h": 0.002160130325,
+          "change_24h": 2.370921543971
+        },
+        "ETH": {
+          "name": "Bridged ETH (NEAR Intents)",
+          "price": 1218.6538550360656,
+          "change_1h": -0.001444982663,
+          "change_24h": -0.002700477087
+        },
+        "ZEC": {
+          "name": "Zcash AI",
+          "price": 0.000426855776929032,
+          "change_1h": 0.0,
+          "change_24h": -0.972695966139
+        },
+        "IOTA": {
+          "name": "IOTA",
+          "price": 0.02320037678507124,
+          "change_1h": -0.134549343979,
+          "change_24h": 0.574559202029
+        },
+        "STORJ": {
+          "name": "Storj",
+          "price": 0.009374265216345112,
+          "change_1h": -0.204236112476,
+          "change_24h": -0.616572020168
+        },
+        "ZRX": {
+          "name": "0x Protocol",
+          "price": 0.059226714562562024,
+          "change_1h": 0.177191746541,
+          "change_24h": -2.349625881733
+        },
+        "TRX": {
+          "name": "TRON",
+          "price": 0.2563886580140553,
+          "change_1h": 0.113684667453,
+          "change_24h": 1.451197927811
+        },
+        "LINK": {
+          "name": "Chainlink",
+          "price": 6.707754251198554,
+          "change_1h": 0.010402570554,
+          "change_24h": 0.33912578551
+        },
+        "ADA": {
+          "name": "Cardano Inu",
+          "price": 6.536392495874e-06,
+          "change_1h": 0.0,
+          "change_24h": 2.771601315073
+        },
+        "REQ": {
+          "name": "Request",
+          "price": 0.03210623159973985,
+          "change_1h": -0.294653331416,
+          "change_24h": 0.258341354365
+        },
+        "FIL": {
+          "name": "Filecoin",
+          "price": 0.37419156720041535,
+          "change_1h": 0.051427326941,
+          "change_24h": 2.262895874519
+        },
+        "THETA": {
+          "name": "Theta Network",
+          "price": 0.11025900754623752,
+          "change_1h": -0.237262721161,
+          "change_24h": -1.5943932653
+        },
+        "QNT": {
+          "name": "Quant",
+          "price": 109.07869092246234,
+          "change_1h": -0.585355885199,
+          "change_24h": 3.690441464717
+        },
+        "FET": {
+          "name": "Artificial Superintelligence Alliance",
+          "price": 0.07890578848269819,
+          "change_1h": 0.088234676477,
+          "change_24h": -0.050997527061
+        },
+        "COTI": {
+          "name": "COTI",
+          "price": 0.005399259610286124,
+          "change_1h": -0.053579745573,
+          "change_24h": -2.132606057357
+        },
+        "ALGO": {
+          "name": "Algorand",
+          "price": 0.08598406435722564,
+          "change_1h": 0.26245158332,
+          "change_24h": -4.338274979059
+        },
+        "RUNE": {
+          "name": "Rune",
+          "price": 0.6844192045628563,
+          "change_1h": -0.102145045965,
+          "change_24h": 66.045395484838
+        },
+        "STX": {
+          "name": "Seagate Technology Holdings PLC (Derivatives)",
+          "price": 474.06148309795014,
+          "change_1h": -0.036204619847,
+          "change_24h": 0.127490066235
+        },
+        "CKB": {
+          "name": "Nervos Network",
+          "price": 0.001184672761808229,
+          "change_1h": 0.896953760047,
+          "change_24h": 3.439382375403
+        },
+        "SOL": {
+          "name": "Wrapped Solana",
+          "price": 53.41046462491541,
+          "change_1h": 0.164835946532,
+          "change_24h": -0.628091272239
+        },
+        "AR": {
+          "name": "Arweave",
+          "price": 1.7783505346885724,
+          "change_1h": 0.143633017159,
+          "change_24h": -0.232800809288
+        },
+        "RENDER": {
+          "name": "Render",
+          "price": 0.9788828676250172,
+          "change_1h": -0.014974186382,
+          "change_24h": -1.517674581432
+        },
+        "SKL": {
+          "name": "SKALE",
+          "price": 0.002098228780704064,
+          "change_1h": -0.071824554247,
+          "change_24h": -1.603649010436
+        },
+        "COMP": {
+          "name": "Compound",
+          "price": 10.777383980313562,
+          "change_1h": 0.303897538868,
+          "change_24h": 1.756298188649
+        },
+        "AVAX": {
+          "name": "Avalanche",
+          "price": 5.399119109878013,
+          "change_1h": 0.111482632943,
+          "change_24h": 0.417319200167
+        },
+        "SHIB": {
+          "name": "SHIBA INU",
+          "price": 7.26006477204782e-10,
+          "change_1h": -1.288335692267,
+          "change_24h": -0.710233109382
+        },
+        "CRV": {
+          "name": "Curve DAO Token",
+          "price": 0.11688500538509694,
+          "change_1h": 0.18083217003,
+          "change_24h": -0.643922613976
+        },
+        "GRT": {
+          "name": "The Graph",
+          "price": 0.013206942405729793,
+          "change_1h": -0.377501440489,
+          "change_24h": -0.277746239352
+        },
+        "SUSHI": {
+          "name": "SushiSwap",
+          "price": 0.12042306943591151,
+          "change_1h": -0.423314939298,
+          "change_24h": -1.282384687127
+        },
+        "CAKE": {
+          "name": "Pancake",
+          "price": 1.3108242828853145,
+          "change_1h": 0.227715282675,
+          "change_24h": 3.438051221495
+        },
+        "INJ": {
+          "name": "Injective",
+          "price": 4.491867741624744,
+          "change_1h": -0.210892012828,
+          "change_24h": -0.920467266678
+        },
+        "AAVE": {
+          "name": "Aave",
+          "price": 83.60236159305332,
+          "change_1h": -0.18120243614,
+          "change_24h": 2.01400128172
+        },
+        "1INCH": {
+          "name": "1inch",
+          "price": 0.044984180029634384,
+          "change_1h": 0.115541047731,
+          "change_24h": 1.083501641337
+        },
+        "SUPER": {
+          "name": "PeerMe",
+          "price": 0.000132547983083081,
+          "change_1h": 0.0,
+          "change_24h": 0.500867671578
+        },
+        "MINA": {
+          "name": "Mina",
+          "price": 0.034647527707927374,
+          "change_1h": 0.164697043595,
+          "change_24h": -0.809031926708
+        },
+        "ICP": {
+          "name": "Internet Computer",
+          "price": 1.4017069989526008,
+          "change_1h": -0.185863222901,
+          "change_24h": -0.007579718585
+        },
+        "AIOZ": {
+          "name": "AIOZ Network",
+          "price": 0.05385782791424037,
+          "change_1h": 0.096931686723,
+          "change_24h": -1.456286453898
+        },
+        "PENDLE": {
+          "name": "Pendle",
+          "price": 0.8897939854588179,
+          "change_1h": 0.128155704878,
+          "change_24h": 2.908433441437
+        },
+        "DOG": {
+          "name": "Dog (Bitcoin)",
+          "price": 0.000553460503149775,
+          "change_1h": 1.074463492787,
+          "change_24h": -1.921588995616
+        },
+        "OP": {
+          "name": "Optimism",
+          "price": 0.05733715498339508,
+          "change_1h": 0.20786865077,
+          "change_24h": 1.422243794053
+        },
+        "GMX": {
+          "name": "GMX",
+          "price": 6.698633322527077,
+          "change_1h": 0.247050902028,
+          "change_24h": 1.53726972447
+        },
+        "WLD": {
+          "name": "Worldcoin",
+          "price": 0.19406939818548996,
+          "change_1h": 0.036958146683,
+          "change_24h": 3.701005020747
+        },
+        "AXL": {
+          "name": "Axelar",
+          "price": 0.022243359671850003,
+          "change_1h": -0.240229704597,
+          "change_24h": 1.59133778402
+        },
+        "KAS": {
+          "name": "Kaspa",
+          "price": 0.02266157450263378,
+          "change_1h": -0.751085692379,
+          "change_24h": 5.855079748075
+        },
+        "SUI": {
+          "name": "Sui",
+          "price": 0.5403139233660604,
+          "change_1h": 0.130360630218,
+          "change_24h": -0.724106106969
+        },
+        "ONDO": {
+          "name": "Ondo",
+          "price": 0.19830086054599996,
+          "change_1h": -0.355923101232,
+          "change_24h": -1.664122372479
+        },
+        "APT": {
+          "name": "Aptos",
+          "price": 0.3098096954933495,
+          "change_1h": -0.133855752245,
+          "change_24h": -1.380344494085
+        },
+        "TAO": {
+          "name": "Bittensor",
+          "price": 137.92566753055706,
+          "change_1h": -0.567574911371,
+          "change_24h": 0.46675525644
+        },
+        "LMWR": {
+          "name": "LimeWire",
+          "price": 0.00444906600204537,
+          "change_1h": 1.653364042733,
+          "change_24h": 2.690209194979
+        },
+        "ZRO": {
+          "name": "LayerZero",
+          "price": 0.5971474277318563,
+          "change_1h": -0.21864323005,
+          "change_24h": 1.016236014404
+        },
+        "POL": {
+          "name": "Bridged Polygon (Anubis)",
+          "price": 0.05743274600377833,
+          "change_1h": -0.221529577834,
+          "change_24h": -0.585967284003
+        },
+        "WIF": {
+          "name": "World is Flat",
+          "price": 0.00051017509199091,
+          "change_1h": 0.0,
+          "change_24h": 3.100542930493
+        },
+        "ATH": {
+          "name": "Aethir",
+          "price": 0.002471421895593276,
+          "change_1h": 0.126872162917,
+          "change_24h": -0.134472137852
+        },
+        "ENA": {
+          "name": "Ethena",
+          "price": 0.09293520522444736,
+          "change_1h": 0.209777883371,
+          "change_24h": 0.786602014353
+        },
+        "EIGEN": {
+          "name": "EigenCloud",
+          "price": 0.06082516177500646,
+          "change_1h": -0.09312469623,
+          "change_24h": 0.6814213823
+        },
+        "NIGHT": {
+          "name": "Midnight",
+          "price": 0.03576979061362229,
+          "change_1h": 0.611274232761,
+          "change_24h": -1.963654645204
+        },
+        "TAIKO": {
+          "name": "Taiko",
+          "price": 0.040408079638091336,
+          "change_1h": 0.321581270627,
+          "change_24h": 3.727543594483
+        },
+        "ALEO": {
+          "name": "Aleo",
+          "price": 0.016959086039285476,
+          "change_1h": 0.122099358733,
+          "change_24h": -1.609214329034
+        },
+        "HYPE": {
+          "name": "Hyperliquid",
+          "price": 57.024722095501154,
+          "change_1h": -0.154843793366,
+          "change_24h": 2.356217698565
+        },
+        "WLFI": {
+          "name": "World Liberty Financial",
+          "price": 0.006015526386339914,
+          "change_1h": -1.655662575333,
+          "change_24h": -0.536830132876
+        },
+        "MANTRA": {
+          "name": "MANTRA",
+          "price": 0.001382838877498914,
+          "change_1h": -0.820780824204,
+          "change_24h": -3.587587120252
+        },
+        "BTC": {
+          "name": "Bitcoin",
+          "price": 44387.39363841691,
+          "change_1h": -0.054796270623,
+          "change_24h": -0.445655029951
+        },
+        "UNI": {
+          "name": "Uniswap",
+          "price": 3.6866119734031213,
+          "change_1h": 1.044399863665,
+          "change_24h": 4.434428815886
+        },
+        "BABY": {
+          "name": "Babylon",
+          "price": 0.004568381745717498,
+          "change_1h": 0.126767806119,
+          "change_24h": -4.871935352652
+        },
+        "W": {
+          "name": "Wormhole",
+          "price": 0.006568071082516192,
+          "change_1h": -0.218457202592,
+          "change_24h": 1.168275258067
         }
       }
     }
